@@ -1,10 +1,226 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Chasen Mauldin's professional résumé: AI systems, product thinking and engineering."><title>Chasen Mauldin | Résumé</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#101614;color:#eaf0e8;font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}.nav{max-width:850px;margin:24px auto;display:flex;justify-content:space-between;align-items:center;gap:15px;padding:0 15px}.nav a{color:#b9f282;font-weight:650;text-decoration:none}.nav button{cursor:pointer;background:#b9f282;color:#172317;border:0;border-radius:7px;padding:11px 16px;font:600 14px system-ui}main{max-width:850px;margin:0 auto 45px;padding:38px 45px;background:#f5f6f1;color:#222d26;border-radius:9px}h1{font-size:38px;line-height:1.1;letter-spacing:-.05em;margin:0 0 4px}header p{margin:4px 0;font-size:14px}a{color:inherit}h2{font-size:15px;letter-spacing:.07em;text-transform:uppercase;color:#375b36;border-bottom:1px solid #aebba8;margin:24px 0 10px;padding-bottom:4px}h3{font-size:15px;margin:0;line-height:1.3}.title-row{display:flex;justify-content:space-between;align-items:start;gap:13px}.date{font-size:12px;color:#526452;white-space:nowrap}.org{font-size:13px;color:#4d5e50;margin:3px 0}ul{margin:6px 0 12px;padding-left:17px}li{padding-left:2px;margin-bottom:4px}p{margin:6px 0}section:last-child{margin-bottom:0}@media(max-width:550px){main{margin:0 10px 25px;padding:25px 20px}h1{font-size:32px}.title-row{display:block}.date{display:block}.nav{margin:16px auto}}@media print{@page{size:letter;margin:.55in}body{background:white;color:black;font-size:10pt;line-height:1.3}.nav{display:none}main{background:white;border-radius:0;padding:0;margin:0;max-width:none;color:black}h1{font-size:27pt}header p{font-size:10pt}h2{font-size:11pt;margin:11pt 0 5pt}h3{font-size:10.5pt}.date,.org{font-size:9pt}li{margin-bottom:2pt}ul{margin:3pt 0 6pt}a{text-decoration:none}article{break-inside:avoid}}
-</style></head><body><nav class="nav"><a href="index.html">← Back to portfolio</a><button type="button" onclick="window.print()">Print / Save as PDF</button></nav><main><header><h1>Chasen Mauldin</h1><p><b>AI Systems · Product Thinking · Engineering</b></p><p>Austin, TX · <a href="mailto:mauldich@outlook.com">mauldich@outlook.com</a> · <a href="https://www.linkedin.com/in/chasenmauldin/">LinkedIn</a> · <a href="https://github.com/mauldin123">GitHub</a></p></header>
-<section><h2>Professional experience</h2><article><div class="title-row"><h3>Software QA Engineer II</h3><span class="date">Oct 2025 – Present</span></div><p class="org">Alliance Technical Group (acquired ESC Spectrum) · Austin, TX</p><ul><li>Designed a governed agentic engineering workflow with delegated implementation, independent review, iterative correction, and scripted quality gates.</li><li>Authored, migrated, or refactored 180+ automated tests in under six months; collaborated across product, engineering, and QA on automation priorities.</li><li>Maintain shared automation integrations and review tooling changes supporting desktop, database, and industrial systems validation.</li><li>Built a self-service configuration setup and validation tool adopted by 22 implementation engineers.</li></ul></article><article><div class="title-row"><h3>Implementation Engineer II / I</h3><span class="date">Feb 2024 – Sept 2025</span></div><p class="org">ESC Spectrum / Alliance Technical Group · Austin, TX</p><ul><li>Delivered 20+ industrial data acquisition implementations across both roles, from requirements discovery through deployment.</li><li>Translated user and regulatory requirements into integrated solutions; worked across customer operations, engineering, support, and training.</li><li>Built SQL reporting pipelines and supported data validation, infrastructure migrations, and customer cutovers.</li></ul></article></section>
-<section><h2>Selected product and AI development</h2><article><div class="title-row"><h3>DynastyLottery.com</h3><span class="date">2025 – Present</span></div><ul><li>Independently built and launched a Next.js fantasy football product with Sleeper integration, configurable lotteries, live reveals, and draft tools; reached 500 users without paid marketing.</li></ul></article><article><div class="title-row"><h3>Personal Brain</h3><span class="date">2026 – Present</span></div><ul><li>Developing a persistent AI career intelligence system with structured records, scheduled discovery, read-only recruiting mail sync, reviewable preparation, and briefings. Unattended reasoning and authorized submission remain in development.</li></ul></article></section>
-<section><h2>Skills</h2><p>Product discovery, requirements analysis, prioritization, stakeholder management, workflow design, AI orchestration, evaluation, MCP, automation, SQL, Python, C#, JavaScript, TypeScript, Next.js, Git, CI/CD.</p></section>
-<section><h2>Education</h2><p><b>Oregon State University</b> · B.S. Computer Science, 2023</p><p><b>The University of Texas at Austin</b> · B.S. Kinesiology &amp; Health (Sport Management), 2020; Elements of Computing Certificate</p></section>
-</main></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chasen Mauldin's public résumé covering product delivery, AI systems, and engineering.">
+  <title>Chasen Mauldin | Résumé</title>
+  <style>
+    /* pf- identifies the portfolio's page and section styles. */
+    :root {
+      --background: #101614;
+      --surface: #f5f6f1;
+      --foreground: #19231d;
+      --muted: #4a5a50;
+      --border: #bcc7bc;
+      --accent: #b9f282;
+      --section-accent: #375b36;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--foreground);
+      font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .pf-nav, .pf-page { width: min(880px, calc(100% - 32px)); margin-inline: auto; }
+    .pf-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      padding-block: 16px;
+    }
+    .pf-nav a { color: var(--accent); font-weight: 650; }
+    .pf-print {
+      min-height: 44px;
+      padding: 7px 13px;
+      border: 1px solid var(--accent);
+      border-radius: 2px;
+      background: var(--accent);
+      color: var(--foreground);
+      font: 650 14px system-ui, sans-serif;
+      cursor: pointer;
+    }
+    .pf-page { background: var(--surface); padding: clamp(20px, 5vw, 46px); margin-bottom: 36px; }
+    a { color: inherit; text-underline-offset: 0.18em; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--section-accent); outline-offset: 4px; }
+    .pf-nav :focus-visible { outline-color: var(--accent); }
+    .pf-header { border-inline-start: 3px solid var(--section-accent); padding-inline-start: 14px; }
+    h1 { margin: 0; font-size: clamp(32px, 5vw, 46px); line-height: 1.08; letter-spacing: -0.045em; }
+    .pf-lead { margin: 6px 0; font-weight: 650; }
+    .pf-meta { color: var(--muted); font-size: 13px; }
+    .pf-contact { display: flex; flex-wrap: wrap; gap: 2px 13px; margin: 0; }
+    .pf-section { margin-top: 24px; }
+    h2 {
+      margin: 0 0 9px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+      color: var(--section-accent);
+      font-size: 17px;
+      letter-spacing: -0.015em;
+    }
+    h3 { margin: 0; font-size: 15px; line-height: 1.35; }
+    .pf-org { margin: 0 0 8px; }
+    .pf-row { display: flex; justify-content: space-between; align-items: baseline; gap: 3px 12px; }
+    .pf-date { flex: none; }
+    article + article { margin-top: 9px; }
+    ul { margin: 4px 0 0; padding-inline-start: 19px; }
+    li + li { margin-top: 3px; }
+    .pf-details { margin: 3px 0 0; }
+    .pf-skills { margin: 0; }
+    .pf-skills div { display: grid; grid-template-columns: 128px 1fr; gap: 0 10px; }
+    .pf-skills div + div { margin-top: 3px; }
+    dt { font-weight: 650; }
+    dd { margin: 0; }
+
+    @media (max-width: 550px) {
+      .pf-row, .pf-skills div { display: block; }
+      .pf-date { display: block; }
+      .pf-skills div + div { margin-top: 7px; }
+    }
+
+    @media print {
+      @page { size: letter; margin: 0.5in; }
+      body { background: white; color: black; font-size: 9.5pt; line-height: 1.25; }
+      .pf-nav { display: none; }
+      .pf-page { width: auto; margin: 0; padding: 0; background: white; }
+      h1 { font-size: 25pt; }
+      .pf-meta { font-size: 9pt; }
+      .pf-section { margin-top: 10pt; }
+      h2 { font-size: 11pt; margin-bottom: 4pt; }
+      h3 { font-size: 10pt; }
+      article, .pf-header, .pf-skills { break-inside: avoid; }
+      h2 { break-after: avoid; }
+      article + article { margin-top: 4pt; }
+      ul { margin-top: 2pt; }
+      li + li { margin-top: 1pt; }
+      a { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="pf-nav" aria-label="Résumé actions">
+    <a href="index.html">← Back to portfolio</a>
+    <button class="pf-print" type="button" onclick="window.print()">Print / Save as PDF</button>
+  </nav>
+
+  <main class="pf-page">
+    <header class="pf-header">
+      <h1>Chasen Mauldin</h1>
+      <p class="pf-lead">Product Management · AI Systems · Engineering</p>
+      <p class="pf-contact pf-meta">
+        <span>Austin, TX</span>
+        <a href="mailto:mauldich@outlook.com">mauldich@outlook.com</a>
+        <a href="https://www.linkedin.com/in/chasenmauldin/">LinkedIn</a>
+        <a href="https://github.com/mauldin123">GitHub</a>
+      </p>
+    </header>
+
+    <section class="pf-section" aria-labelledby="experience">
+      <h2 id="experience">Professional experience</h2>
+      <p class="pf-org pf-meta">Alliance Technical Group (acquired ESC Spectrum) · Austin, TX</p>
+      <article>
+        <div class="pf-row">
+          <h3>Software QA Engineer II</h3>
+          <span class="pf-date pf-meta">Oct 2025 to present</span>
+        </div>
+        <ul>
+          <li>Built a reporting comparison tool adopted by five departments. Used reviewer feedback to improve how it flags false positives and identifies differences that warrant holding a release.</li>
+          <li>Designed an AI-assisted engineering workflow that turns ambiguous requirements into execution plans and uses human review, iterative validation, and release criteria.</li>
+          <li>Set automation priorities with product, engineering, and QA. Authored, migrated, or refactored 180+ automated tests in under six months.</li>
+          <li>Turned a regulatory reporting specification into a test plan and prioritized stories, creating a reusable approach for feature handoffs.</li>
+          <li>Maintain shared automation tooling and review changes that support desktop, database, and hardware testing.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="pf-row">
+          <h3>Implementation Engineer II</h3>
+          <span class="pf-date pf-meta">Feb 2025 to Sep 2025</span>
+        </div>
+        <ul>
+          <li>Delivered 20+ industrial data acquisition projects across both implementation roles, from requirements gathering through deployment.</li>
+          <li>Served as the technical contact for plant teams, translating reporting needs into system designs and resolving scope, schedule, and integration issues.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="pf-row">
+          <h3>Implementation Engineer I</h3>
+          <span class="pf-date pf-meta">Feb 2024 to Feb 2025</span>
+        </div>
+        <ul>
+          <li>Built SQL reporting pipelines, diagnosed data discrepancies, and coordinated infrastructure migrations and client cutovers.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="pf-section" aria-labelledby="projects">
+      <h2 id="projects">Selected engineering and product development</h2>
+      <article>
+        <div class="pf-row">
+          <h3>Personal Brain</h3>
+          <span class="pf-date pf-meta">2026 to present</span>
+        </div>
+        <p class="pf-details">Built and operate a personal AI system on a headless Linux VM. It tracks verified job opportunities, syncs recruiting email with read-only access, and prepares briefings and application materials for review.</p>
+      </article>
+      <article>
+        <div class="pf-row">
+          <h3><a href="https://dynastylottery.com/">DynastyLottery.com</a></h3>
+          <span class="pf-date pf-meta">2025 to present</span>
+        </div>
+        <p class="pf-details">Launched a fantasy football platform that reached 500 users without paid marketing. Used commissioner feedback to prioritize Sleeper integration, weighted lotteries, live reveals, and mock drafts.</p>
+      </article>
+      <article>
+        <div class="pf-row">
+          <h3>Test case search</h3>
+          <span class="pf-date pf-meta">2026</span>
+        </div>
+        <p class="pf-details">Built a search tool that explains why test cases match a query. Refined it with tester feedback, and the QA team now uses it daily.</p>
+      </article>
+      <article>
+        <div class="pf-row">
+          <h3>AI cost and delivery dashboard</h3>
+          <span class="pf-date pf-meta">2026</span>
+        </div>
+        <p class="pf-details">Built a dashboard connecting AI spending to sprint output to guide budget decisions.</p>
+      </article>
+      <article>
+        <div class="pf-row">
+          <h3>Self-service engineering QA</h3>
+          <span class="pf-date pf-meta">2026</span>
+        </div>
+        <p class="pf-details">Built a setup and validation tool used by development, QA, and engineering teams.</p>
+      </article>
+    </section>
+
+    <section class="pf-section" aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <dl class="pf-skills">
+        <div><dt>Product and delivery</dt><dd>User discovery, requirements analysis, roadmapping, prioritization, backlog definition, stakeholder management</dd></div>
+        <div><dt>AI systems</dt><dd>Agent orchestration, evaluation, MCP, retrieval-augmented generation, AI cost analysis</dd></div>
+        <div><dt>Engineering</dt><dd>Python, C#, TypeScript, JavaScript, SQL, Next.js, REST APIs, Azure DevOps, Git, CI/CD, QA automation</dd></div>
+      </dl>
+    </section>
+
+    <section class="pf-section" aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <article>
+        <div class="pf-row">
+          <h3>Oregon State University</h3>
+          <span class="pf-date pf-meta">2023</span>
+        </div>
+        <p class="pf-details">B.S. in Computer Science</p>
+      </article>
+      <article>
+        <div class="pf-row">
+          <h3>The University of Texas at Austin</h3>
+          <span class="pf-date pf-meta">2020</span>
+        </div>
+        <p class="pf-details">B.S. in Kinesiology &amp; Health, Sport Management · Elements of Computing Certificate</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
